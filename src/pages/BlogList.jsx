@@ -7,6 +7,13 @@ import './Blog.css';
 
 const postsData = [
   {
+    path: "/blog/mens-day-model-shoot-nearby-studio",
+    title: "Men's Day at Nearby Studio: Our Team Got the Model Shoot Treatment",
+    excerpt: "For International Men's Day, the men of Sripada Studios stepped in front of the camera, each with his own concept, props and edit. Here's how the series came together...",
+    date: "November 19, 2026",
+    author: "Nearby Studio"
+  },
+  {
     path: "/blog/real-models-vs-ai-models-brand-photoshoot",
     title: "Real Models vs AI Models: Why Brands That Want Trust Shoot Real People",
     excerpt: "AI can generate a flawless model in minutes, but shoppers can't judge fit, fabric or scale from it. Here's why real models build trust and what a model shoot in Rajajinagar includes...",
