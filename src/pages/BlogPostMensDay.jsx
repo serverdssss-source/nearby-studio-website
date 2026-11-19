@@ -15,7 +15,7 @@ const posts = [
   { href: 'https://www.instagram.com/p/Df3-RlZn4Pb/', alt: 'Close-up black-and-white portrait of a man half hidden behind a lamp shade' },
   { href: 'https://www.instagram.com/p/Dfrur4-H0QL/', alt: 'Overhead shot of a man lying in a circle of spotlight on a black floor' },
   { href: 'https://www.instagram.com/p/DfwVXGAn1Lr/', alt: 'Man in sunglasses holding a book and a red mug on a sofa' },
-  { href: 'https://www.instagram.com/p/DfhYFEDnxdP/', alt: 'Man holding a book over his face with a guitar beside him' },
+  { href: 'https://www.instagram.com/p/DfhYFEDnxdP/', alt: "'After Hours' magazine-cover poster of a man holding a book over his face" },
   { href: 'https://www.instagram.com/p/Dfpc5AkH4k9/', alt: 'Man seated on a stool hugging a guitar against a white backdrop' },
 ];
 
@@ -83,7 +83,7 @@ const BlogPostMensDay = () => {
             <strong>The phone in your pocket is enough.</strong> Several of the portraits were shot on an iPhone. A good concept, a controlled space and a careful edit did the heavy lifting.
           </p>
           <p>
-            <strong>An edit with a point of view.</strong> The series is finished in black and white with touches of red, and some frames became full movie-style posters with their own titles, so it reads like a set of covers rather than a set of snapshots.
+            <strong>An edit with a point of view.</strong> The series is finished in black and white with touches of red, and some frames became full posters and magazine covers with their own titles, so it reads like a set of covers rather than a set of snapshots.
           </p>
 
           <h2>Every shoot is built around you</h2>
