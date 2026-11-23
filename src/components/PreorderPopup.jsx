@@ -1,18 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { useLocation } from 'react-router-dom';
 import { X } from 'lucide-react';
 import './PreorderPopup.css';
 
 // Site-wide "pre-orders are open" popup for the 2027 Kannada meme calendar,
 // ported from the Sripada Studios site. The shop lives on sripadastudios.com,
 // so both buttons link there (new tab, so visitors don't lose Nearby Studio).
-// Shows once per browser session, 2 seconds after the first page load; closes only via the close button
+// Shows on every page, 2 seconds after every page load/refresh; closes only via the close button
 // (or one of the buttons) — clicking outside or pressing Escape does nothing.
 // Styled with plain CSS (PreorderPopup.css) so it doesn't depend on Tailwind utilities.
 
 const DELAY_MS = 2000;
-const HIDDEN_ON = ['/adminbs'];
 const SHOP_URL = 'https://www.sripadastudios.com/calendar';
 
 const product = {
@@ -27,42 +25,18 @@ const product = {
 
 const PREORDER_URL = `${SHOP_URL}/${product.slug}/preorder`;
 
-const SEEN_KEY = 'nearby-preorder-popup-2027';
-let shownThisLoad = false; // fallback when sessionStorage is unavailable
-const alreadyShown = () => {
-  if (shownThisLoad) return true;
-  try {
-    return sessionStorage.getItem(SEEN_KEY) === '1';
-  } catch {
-    return false;
-  }
-};
-const markShown = () => {
-  shownThisLoad = true;
-  try {
-    sessionStorage.setItem(SEEN_KEY, '1');
-  } catch {
-    /* private mode etc. — in-memory flag still prevents repeats */
-  }
-};
-
 export default function PreorderPopup() {
-  const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
   const closeRef = useRef(null);
 
-  const hidden = HIDDEN_ON.some((p) => pathname === p || pathname.startsWith(`${p}/`));
-
   useEffect(() => {
-    if (hidden || alreadyShown()) return;
     const t = setTimeout(() => {
-      // Never stack a second copy, and only show once per browser session.
-      if (alreadyShown() || document.querySelector('.po-dialog')) return;
-      markShown();
+      // Never stack a second copy on top of one that's already showing.
+      if (document.querySelector('.po-dialog')) return;
       setOpen(true);
     }, DELAY_MS);
     return () => clearTimeout(t);
-  }, [hidden]);
+  }, []);
 
   // Hard scroll lock while open; also block wheel/touch in case a smooth-scroll lib listens directly.
   useEffect(() => {
@@ -91,7 +65,7 @@ export default function PreorderPopup() {
     };
   }, [open]);
 
-  if (hidden || !open || typeof document === 'undefined') return null;
+  if (!open || typeof document === 'undefined') return null;
 
   const discount = Math.round(((product.mrp - product.price) / product.mrp) * 100);
   const close = () => setOpen(false);
