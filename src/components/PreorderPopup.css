@@ -1,0 +1,184 @@
+/* Pre-order popup (2027 calendar) — mirrors components/preorder-popup.tsx on sswebsite */
+
+@keyframes po-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes po-pop-in {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(0.95); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+
+.po-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgb(0 0 0 / 0.6);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  animation: po-fade-in 300ms ease-out both;
+}
+
+.po-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: 2001;
+  width: calc(100% - 2rem);
+  max-width: 28rem;
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  transform: translate(-50%, -50%);
+  border: 3px solid #f5f5f3;
+  border-radius: 1.5rem;
+  background: #f3f8f8;
+  color: #0b0b0f;
+  text-align: left;
+  box-shadow: 0 30px 60px -20px rgb(0 0 0 / 0.7);
+  animation: po-pop-in 300ms ease-out both;
+}
+
+.po-dialog *,
+.po-dialog *::before,
+.po-dialog *::after { box-sizing: border-box; }
+
+.po-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 0;
+  border-radius: 9999px;
+  background: #0b0b0f;
+  color: #f5f5f3;
+  cursor: pointer;
+  transition: transform 150ms ease;
+}
+.po-close:hover { transform: scale(1.1); }
+.po-close:focus-visible { outline: 2px solid #f5a623; outline-offset: 2px; }
+
+.po-media {
+  position: relative;
+  width: 100%;
+  height: 14rem;
+  background: #e6f1f2;
+}
+.po-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  object-fit: contain;
+}
+
+.po-badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  transform: rotate(-6deg);
+  padding: 0.375rem 0.875rem;
+  border-radius: 9999px;
+  background: #f5a623;
+  color: #0b0b0f;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  box-shadow: 0 9px 20px -10px rgb(0 0 0 / 0.5);
+}
+
+.po-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.po-eyebrow {
+  margin: 0;
+  color: #0f3f45;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.po-title {
+  margin: 0;
+  color: #0b0b0f;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.po-desc {
+  margin: 0;
+  color: rgb(0 0 0 / 0.65);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.po-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.po-price-now {
+  color: #0f3f45;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 800;
+}
+.po-price-mrp {
+  color: rgb(0 0 0 / 0.45);
+  font-size: 0.875rem;
+  text-decoration: line-through;
+}
+.po-price-off {
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  background: #0f3f45;
+  color: #f5f5f3;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+}
+
+.po-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.po-btn {
+  flex: 1 1 0%;
+  display: block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 9999px;
+  border: 2px solid #0b0b0f;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+.po-btn-solid { background: #0b0b0f; color: #f5f5f3; }
+.po-btn-solid:hover { transform: translateY(-2px); color: #f5f5f3; }
+.po-btn-outline { background: transparent; color: #0b0b0f; }
+.po-btn-outline:hover { background: #0b0b0f; color: #f5f5f3; }
+
+@media (min-width: 640px) {
+  .po-media { height: 16rem; }
+  .po-actions { flex-direction: row; }
+}

@@ -3,6 +3,7 @@ import { lazy, Suspense, useEffect } from "react";
 import { Analytics } from '@vercel/analytics/react';
 import './App.css';
 import ScrollToTopButton from './components/ScrollToTop';
+import PreorderPopup from './components/PreorderPopup';
 
 // Critical components - load immediately (above fold)
 import Navbar from './components/Navbar';
@@ -208,6 +209,7 @@ function App() {
     <>
       <Router>
         <AppRoutes />
+        <PreorderPopup />
       </Router>
       <Analytics />
     </>
