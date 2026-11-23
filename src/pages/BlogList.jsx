@@ -7,10 +7,45 @@ import './Blog.css';
 
 const postsData = [
   {
+    path: "/blog/studio-near-malleshwaram-yeshwanthpur-vijayanagar-basaveshwaranagar",
+    title: "A Photo, Video and Podcast Studio Near Malleshwaram, Yeshwanthpur, Vijayanagar and Basaveshwaranagar",
+    excerpt: "Searching for a studio near you in West Bengaluru? Here's where Nearby Studio in Rajajinagar is, which neighbourhoods it's convenient for and what you can shoot when you get here...",
+    date: "November 23, 2026",
+    author: "Nearby Studio"
+  },
+  {
+    path: "/blog/youtube-studio-bangalore-rent-by-hour",
+    title: "YouTube Studio in Bangalore: Rent a Ready-to-Shoot Set by the Hour",
+    excerpt: "Poor sound, flat lighting and a messy background lose viewers in seconds. Here's how renting a YouTube studio in Rajajinagar works, which camera setup to pick and what it costs...",
+    date: "November 21, 2026",
+    author: "Nearby Studio"
+  },
+  {
     path: "/blog/mens-day-model-shoot-nearby-studio",
     title: "Men's Day at Nearby Studio: Our Team Got the Model Shoot Treatment",
     excerpt: "For International Men's Day, the men of Sripada Studios stepped in front of the camera, each with his own concept, props and edit. Here's how the series came together...",
     date: "November 19, 2026",
+    author: "Nearby Studio"
+  },
+  {
+    path: "/blog/corporate-headshots-team-photoshoot-bengaluru",
+    title: "Corporate Headshots in Bengaluru: Team and LinkedIn Photos That Look Like You",
+    excerpt: "Your headshot is often your first impression. Here's how to plan studio headshots for yourself or your whole team, what to wear and which package suits you...",
+    date: "November 18, 2026",
+    author: "Nearby Studio"
+  },
+  {
+    path: "/blog/reels-shoot-studio-bangalore-batch-content",
+    title: "Reels Shoot Studio in Bangalore: Batch a Month of Content in One Day",
+    excerpt: "Filming every day wears creators out. Here's a simple plan, with a sample shot list, for recording 15-30 reels in a single studio day at Nearby Studio, Rajajinagar...",
+    date: "November 16, 2026",
+    author: "Nearby Studio"
+  },
+  {
+    path: "/blog/studio-rental-price-bangalore-per-hour",
+    title: "Studio Rental Price in Bangalore (2026): What an Hour Really Costs",
+    excerpt: "Most studio websites hide their prices. Here's the full Nearby Studio price list, what each option includes, and the questions to ask any studio before you pay...",
+    date: "November 14, 2026",
     author: "Nearby Studio"
   },
   {

@@ -62,6 +62,11 @@ const BlogPostKannadaPodcast = lazy(() => import("./pages/BlogPostKannadaPodcast
 const BlogPostProductPhotography = lazy(() => import("./pages/BlogPostProductPhotography"));
 const BlogPostRealVsAIModels = lazy(() => import("./pages/BlogPostRealVsAIModels"));
 const BlogPostMensDay = lazy(() => import("./pages/BlogPostMensDay"));
+const BlogPostStudioRentalPrice = lazy(() => import("./pages/BlogPostStudioRentalPrice"));
+const BlogPostYouTubeStudio = lazy(() => import("./pages/BlogPostYouTubeStudio"));
+const BlogPostCorporateHeadshots = lazy(() => import("./pages/BlogPostCorporateHeadshots"));
+const BlogPostReelsBatchShoot = lazy(() => import("./pages/BlogPostReelsBatchShoot"));
+const BlogPostStudioNearWestBengaluru = lazy(() => import("./pages/BlogPostStudioNearWestBengaluru"));
 
 // Optimized loading fallback
 const LoadingFallback = () => (
@@ -187,6 +192,11 @@ export function AppRoutes() {
             <Route path="/blog/product-photography-studio-bengaluru" element={<BlogPostProductPhotography />} />
             <Route path="/blog/real-models-vs-ai-models-brand-photoshoot" element={<BlogPostRealVsAIModels />} />
             <Route path="/blog/mens-day-model-shoot-nearby-studio" element={<BlogPostMensDay />} />
+            <Route path="/blog/studio-rental-price-bangalore-per-hour" element={<BlogPostStudioRentalPrice />} />
+            <Route path="/blog/youtube-studio-bangalore-rent-by-hour" element={<BlogPostYouTubeStudio />} />
+            <Route path="/blog/corporate-headshots-team-photoshoot-bengaluru" element={<BlogPostCorporateHeadshots />} />
+            <Route path="/blog/reels-shoot-studio-bangalore-batch-content" element={<BlogPostReelsBatchShoot />} />
+            <Route path="/blog/studio-near-malleshwaram-yeshwanthpur-vijayanagar-basaveshwaranagar" element={<BlogPostStudioNearWestBengaluru />} />
           </Routes>
         </Suspense>
     </>

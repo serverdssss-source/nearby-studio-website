@@ -13,7 +13,8 @@ const SEO = ({
   keywords = "studio rental Bengaluru, podcast studio Bengaluru, model shoot studio, content creation studio",
   ogImage = "/share/og-logo.jpg", // vercel.json serves WhatsApp a square copy
   canonical,
-  type = "website"
+  type = "website",
+  faqs // optional [{ q, a }] with plain-text answers, emitted as FAQPage schema
 }) => {
   const { pathname } = useLocation();
   // Each page canonicalises to itself (lowercase, no trailing slash) unless told otherwise
@@ -38,6 +39,16 @@ const SEO = ({
     }
   };
 
+  const faqSchema = faqs?.length > 0 && {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a }
+    }))
+  };
+
   return (
     <Helmet>
       <title>{title}</title>
@@ -59,6 +70,9 @@ const SEO = ({
 
       {articleSchema && (
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+      )}
+      {faqSchema && (
+        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       )}
     </Helmet>
   );
