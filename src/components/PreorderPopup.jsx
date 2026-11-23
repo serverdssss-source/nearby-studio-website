@@ -7,7 +7,7 @@ import './PreorderPopup.css';
 // Site-wide "pre-orders are open" popup for the 2027 Kannada meme calendar,
 // ported from the Sripada Studios site. The shop lives on sripadastudios.com,
 // so both buttons link there (new tab, so visitors don't lose Nearby Studio).
-// Shows 2 seconds after every page load/refresh; closes only via the close button
+// Shows once per browser session, 2 seconds after the first page load; closes only via the close button
 // (or one of the buttons) — clicking outside or pressing Escape does nothing.
 // Styled with plain CSS (PreorderPopup.css) so it doesn't depend on Tailwind utilities.
 
@@ -27,6 +27,25 @@ const product = {
 
 const PREORDER_URL = `${SHOP_URL}/${product.slug}/preorder`;
 
+const SEEN_KEY = 'nearby-preorder-popup-2027';
+let shownThisLoad = false; // fallback when sessionStorage is unavailable
+const alreadyShown = () => {
+  if (shownThisLoad) return true;
+  try {
+    return sessionStorage.getItem(SEEN_KEY) === '1';
+  } catch {
+    return false;
+  }
+};
+const markShown = () => {
+  shownThisLoad = true;
+  try {
+    sessionStorage.setItem(SEEN_KEY, '1');
+  } catch {
+    /* private mode etc. — in-memory flag still prevents repeats */
+  }
+};
+
 export default function PreorderPopup() {
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
@@ -35,8 +54,13 @@ export default function PreorderPopup() {
   const hidden = HIDDEN_ON.some((p) => pathname === p || pathname.startsWith(`${p}/`));
 
   useEffect(() => {
-    if (hidden) return;
-    const t = setTimeout(() => setOpen(true), DELAY_MS);
+    if (hidden || alreadyShown()) return;
+    const t = setTimeout(() => {
+      // Never stack a second copy, and only show once per browser session.
+      if (alreadyShown() || document.querySelector('.po-dialog')) return;
+      markShown();
+      setOpen(true);
+    }, DELAY_MS);
     return () => clearTimeout(t);
   }, [hidden]);
 
