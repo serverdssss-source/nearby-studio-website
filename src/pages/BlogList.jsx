@@ -7,6 +7,13 @@ import './Blog.css';
 
 const postsData = [
   {
+    path: "/blog/how-to-start-a-podcast-bangalore",
+    title: "How to Start a Podcast in Bangalore: Equipment, Setup and Your First Episode",
+    excerpt: "Got a podcast idea but no episode online yet? Here's how to choose a format, what equipment you actually need, home vs studio costs and how to record and publish your first episode...",
+    date: "December 7, 2026",
+    author: "Nearby Studio"
+  },
+  {
     path: "/blog/studio-near-malleshwaram-yeshwanthpur-vijayanagar-basaveshwaranagar",
     title: "A Photo, Video and Podcast Studio Near Malleshwaram, Yeshwanthpur, Vijayanagar and Basaveshwaranagar",
     excerpt: "Searching for a studio near you in West Bengaluru? Here's where Nearby Studio in Rajajinagar is, which neighbourhoods it's convenient for and what you can shoot when you get here...",
