@@ -27,6 +27,7 @@ const GreenScreen = lazy(() => import("./components/GreenScreen"));
 const PrivacyPolicy = lazy(() => import("./components/PrivacyPolicy"));
 const BookingPage = lazy(() => import("./pages/BookingPage.tsx"));
 const AdminDashboard = lazy(() => import("./components/booking/AdminDashboard"));
+const Testimonials = lazy(() => import("./pages/Testimonials"));
 const BlogList = lazy(() => import("./pages/BlogList"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const BlogPostOutgrownHome = lazy(() => import("./pages/BlogPostOutgrownHome"));
@@ -153,6 +154,7 @@ export function AppRoutes() {
             <Route path="/studios" element={<><SEO title="Studio Spaces for Rent in Bengaluru | Nearby Studio" description="Explore Nearby Studio's shoot spaces in Rajajinagar, Bengaluru: sets, backdrops, lighting and equipment for photo, video and podcast production." /><Studios /></>} />
             <Route path="/fashionshoot" element={<><SEO title="Fashion & Model Shoot Studio in Bengaluru | Nearby Studio" description="Book a fashion, model or product shoot studio in Rajajinagar, Bengaluru with professional lighting, backdrops and styling space." /><FashionShoot /></>} />
             <Route path="/greenscreenshoot" element={<><SEO title="Green Screen Studio in Bengaluru | Nearby Studio" description="Shoot ads, explainers and VFX content in Nearby Studio's green screen studio in Rajajinagar, Bengaluru, with evenly lit chroma setups." /><GreenScreen /></>} />
+            <Route path="/testimonials" element={<><SEO title="Client Testimonials | Nearby Studio, Rajajinagar, Bengaluru" description="Watch video testimonials from creators, brands and podcasters who shot at Nearby Studio in Rajajinagar, Bengaluru." /><Testimonials /></>} />
             <Route path="/privacy-policy" element={<><SEO title="Privacy Policy | Nearby Studio" description="How Nearby Studio collects, uses and protects your information." /><PrivacyPolicy /></>} />
             <Route path="/adminbs" element={<AdminDashboard />} />
             <Route path="/Podcast" element={<Navigate to="/podcast" replace />} />

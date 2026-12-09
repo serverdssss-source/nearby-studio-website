@@ -270,6 +270,24 @@ const Navbar = () => {
           </a>
         </li>
 
+        <li className={location.pathname === '/testimonials' ? 'active' : ''}>
+          <Link
+            to="/testimonials"
+            onClick={() => {
+              setOpen(false);
+              setBookOpen(false);
+            }}
+            onMouseEnter={() => handleEnter(8)}
+            onMouseLeave={() => handleLeave(8)}
+          >
+            <span className="hover-circle" ref={el => circleRefs.current[8] = el}></span>
+            <span className="label-stack">
+              <span className="pill-label" ref={el => labelRefs.current[8] = el}>Testimonials</span>
+              <span className="pill-label-hover" ref={el => hoverLabelRefs.current[8] = el}>Testimonials</span>
+            </span>
+          </Link>
+        </li>
+
         <li className={location.pathname === '/blog' ? 'active' : ''}>
           <Link
             to="/blog"
