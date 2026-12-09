@@ -1,4 +1,4 @@
-import React, { useRef, useEffect } from 'react';
+import React, { useRef, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import ContactForm from '../components/ContactForm';
@@ -11,6 +11,7 @@ const videos = [1, 2, 3, 4, 5, 6, 7].map((n) => ({
 
 export default function Testimonials() {
   const videoRefs = useRef([]);
+  const [firstMuted, setFirstMuted] = useState(true);
 
   // Start the first video muted (browsers only allow muted autoplay)
   useEffect(() => {
@@ -19,6 +20,14 @@ export default function Testimonials() {
     first.muted = true;
     first.play().catch(() => {});
   }, []);
+
+  const toggleFirstMute = () => {
+    const first = videoRefs.current[0];
+    if (!first) return;
+    first.muted = !first.muted;
+    if (!first.muted) first.volume = 1;
+    if (first.paused) first.play().catch(() => {});
+  };
 
   // Pause every other video when one starts playing
   const handlePlay = (index) => {
@@ -51,8 +60,19 @@ export default function Testimonials() {
                   muted={index === 0}
                   loop={index === 0}
                   onPlay={() => handlePlay(index)}
+                  onVolumeChange={index === 0 ? (e) => setFirstMuted(e.currentTarget.muted) : undefined}
                   aria-label={`Client testimonial ${video.id}`}
                 />
+                {index === 0 && (
+                  <button
+                    type="button"
+                    className="testimonial-mute-btn"
+                    onClick={toggleFirstMute}
+                    aria-label={firstMuted ? 'Unmute video' : 'Mute video'}
+                  >
+                    {firstMuted ? '🔇 Tap to unmute' : '🔊 Mute'}
+                  </button>
+                )}
               </div>
             ))}
           </div>
