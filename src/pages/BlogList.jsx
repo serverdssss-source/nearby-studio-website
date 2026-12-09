@@ -7,6 +7,13 @@ import './Blog.css';
 
 const postsData = [
   {
+    path: "/blog/video-podcast-vs-audio-podcast",
+    title: "Video Podcast vs Audio Podcast: Which Should You Choose?",
+    excerpt: "Audio is simpler and cheaper, video gets you found on YouTube and gives you clips. Here's how equipment, editing time, costs and discovery compare, and why many creators record both...",
+    date: "December 9, 2026",
+    author: "Nearby Studio"
+  },
+  {
     path: "/blog/how-to-start-a-podcast-bangalore",
     title: "How to Start a Podcast in Bangalore: Equipment, Setup and Your First Episode",
     excerpt: "Got a podcast idea but no episode online yet? Here's how to choose a format, what equipment you actually need, home vs studio costs and how to record and publish your first episode...",

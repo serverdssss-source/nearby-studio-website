@@ -69,6 +69,7 @@ const BlogPostCorporateHeadshots = lazy(() => import("./pages/BlogPostCorporateH
 const BlogPostReelsBatchShoot = lazy(() => import("./pages/BlogPostReelsBatchShoot"));
 const BlogPostStudioNearWestBengaluru = lazy(() => import("./pages/BlogPostStudioNearWestBengaluru"));
 const BlogPostStartPodcastBangalore = lazy(() => import("./pages/BlogPostStartPodcastBangalore"));
+const BlogPostVideoVsAudioPodcast = lazy(() => import("./pages/BlogPostVideoVsAudioPodcast"));
 
 // Optimized loading fallback
 const LoadingFallback = () => (
@@ -200,6 +201,7 @@ export function AppRoutes() {
             <Route path="/blog/reels-shoot-studio-bangalore-batch-content" element={<BlogPostReelsBatchShoot />} />
             <Route path="/blog/studio-near-malleshwaram-yeshwanthpur-vijayanagar-basaveshwaranagar" element={<BlogPostStudioNearWestBengaluru />} />
             <Route path="/blog/how-to-start-a-podcast-bangalore" element={<BlogPostStartPodcastBangalore />} />
+            <Route path="/blog/video-podcast-vs-audio-podcast" element={<BlogPostVideoVsAudioPodcast />} />
           </Routes>
         </Suspense>
     </>
