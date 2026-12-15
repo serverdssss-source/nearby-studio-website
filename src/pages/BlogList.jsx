@@ -7,6 +7,13 @@ import './Blog.css';
 
 const postsData = [
   {
+    path: "/blog/product-photography-in-a-studio-guide-small-businesses",
+    title: "Product Photography in a Studio: A Guide for Small Businesses and Online Sellers",
+    excerpt: "Online, your photo is your shop window. If you sell on Amazon, Flipkart, Instagram or your own website in Bengaluru, here's how studio product photography works, what to prepare and which shots you need...",
+    date: "December 15, 2026",
+    author: "Nearby Studio"
+  },
+  {
     path: "/blog/video-podcast-vs-audio-podcast",
     title: "Video Podcast vs Audio Podcast: Which Should You Choose?",
     excerpt: "Audio is simpler and cheaper, video gets you found on YouTube and gives you clips. Here's how equipment, editing time, costs and discovery compare, and why many creators record both...",
