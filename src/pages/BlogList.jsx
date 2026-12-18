@@ -7,6 +7,13 @@ import './Blog.css';
 
 const postsData = [
   {
+    path: "/blog/studio-shoot-day-checklist-what-to-prepare",
+    title: "Studio Shoot Day Checklist: What to Prepare Before You Arrive",
+    excerpt: "A studio session runs on a clock. Here's what to prepare from a week before your booking to the moment you walk in—whether you're recording a podcast, shooting reels, products or models...",
+    date: "December 18, 2026",
+    author: "Nearby Studio"
+  },
+  {
     path: "/blog/product-photography-in-a-studio-guide-small-businesses",
     title: "Product Photography in a Studio: A Guide for Small Businesses and Online Sellers",
     excerpt: "Online, your photo is your shop window. If you sell on Amazon, Flipkart, Instagram or your own website in Bengaluru, here's how studio product photography works, what to prepare and which shots you need...",

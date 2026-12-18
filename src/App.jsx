@@ -72,6 +72,7 @@ const BlogPostStudioNearWestBengaluru = lazy(() => import("./pages/BlogPostStudi
 const BlogPostStartPodcastBangalore = lazy(() => import("./pages/BlogPostStartPodcastBangalore"));
 const BlogPostVideoVsAudioPodcast = lazy(() => import("./pages/BlogPostVideoVsAudioPodcast"));
 const BlogPostProductPhotographyGuide = lazy(() => import("./pages/BlogPostProductPhotographyGuide"));
+const BlogPostStudioShootChecklist = lazy(() => import("./pages/BlogPostStudioShootChecklist"));
 
 // Optimized loading fallback
 const LoadingFallback = () => (
@@ -206,6 +207,7 @@ export function AppRoutes() {
             <Route path="/blog/how-to-start-a-podcast-bangalore" element={<BlogPostStartPodcastBangalore />} />
             <Route path="/blog/video-podcast-vs-audio-podcast" element={<BlogPostVideoVsAudioPodcast />} />
             <Route path="/blog/product-photography-in-a-studio-guide-small-businesses" element={<BlogPostProductPhotographyGuide />} />
+            <Route path="/blog/studio-shoot-day-checklist-what-to-prepare" element={<BlogPostStudioShootChecklist />} />
           </Routes>
         </Suspense>
     </>
