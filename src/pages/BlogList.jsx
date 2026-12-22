@@ -7,6 +7,13 @@ import './Blog.css';
 
 const postsData = [
   {
+    path: "/blog/christmas-new-year-photoshoot-ideas-rajajinagar",
+    title: "Christmas & New Year Photoshoot Ideas in Rajajinagar, Bangalore: Family, Couple and Brand Shoots",
+    excerpt: "The last week of December is when everyone wants a good photo. Here are festive studio shoot ideas for families, couples and brands at Nearby Studio, Rajajinagar: themes, outfits, props and reels...",
+    date: "December 22, 2026",
+    author: "Nearby Studio"
+  },
+  {
     path: "/blog/studio-shoot-day-checklist-what-to-prepare",
     title: "Studio Shoot Day Checklist: What to Prepare Before You Arrive",
     excerpt: "A studio session runs on a clock. Here's what to prepare from a week before your booking to the moment you walk in—whether you're recording a podcast, shooting reels, products or models...",
