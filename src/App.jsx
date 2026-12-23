@@ -73,6 +73,11 @@ const BlogPostStartPodcastBangalore = lazy(() => import("./pages/BlogPostStartPo
 const BlogPostVideoVsAudioPodcast = lazy(() => import("./pages/BlogPostVideoVsAudioPodcast"));
 const BlogPostProductPhotographyGuide = lazy(() => import("./pages/BlogPostProductPhotographyGuide"));
 const BlogPostStudioShootChecklist = lazy(() => import("./pages/BlogPostStudioShootChecklist"));
+const BlogPostRoundTablePodcast = lazy(() => import("./pages/BlogPostRoundTablePodcast"));
+const BlogPostGreenScreenCommercialAds = lazy(() => import("./pages/BlogPostGreenScreenCommercialAds"));
+const BlogPostClothingBrandLookbook = lazy(() => import("./pages/BlogPostClothingBrandLookbook"));
+const BlogPostSkincareCosmeticsFoodShoot = lazy(() => import("./pages/BlogPostSkincareCosmeticsFoodShoot"));
+const BlogPostTalkingHeadYouTubeLinkedIn = lazy(() => import("./pages/BlogPostTalkingHeadYouTubeLinkedIn"));
 const BlogPostChristmasNewYearPhotoshoot = lazy(() => import("./pages/BlogPostChristmasNewYearPhotoshoot"));
 
 // Optimized loading fallback
@@ -209,6 +214,11 @@ export function AppRoutes() {
             <Route path="/blog/video-podcast-vs-audio-podcast" element={<BlogPostVideoVsAudioPodcast />} />
             <Route path="/blog/product-photography-in-a-studio-guide-small-businesses" element={<BlogPostProductPhotographyGuide />} />
             <Route path="/blog/studio-shoot-day-checklist-what-to-prepare" element={<BlogPostStudioShootChecklist />} />
+            <Route path="/blog/4-person-round-table-podcast-panel-studio-bangalore" element={<BlogPostRoundTablePodcast />} />
+            <Route path="/blog/green-screen-commercial-ads-explainer-videos-bangalore" element={<BlogPostGreenScreenCommercialAds />} />
+            <Route path="/blog/clothing-brand-lookbook-catalogue-shoot-bangalore" element={<BlogPostClothingBrandLookbook />} />
+            <Route path="/blog/skincare-cosmetics-food-product-shoot-bangalore" element={<BlogPostSkincareCosmeticsFoodShoot />} />
+            <Route path="/blog/talking-head-youtube-linkedin-video-studio-bangalore" element={<BlogPostTalkingHeadYouTubeLinkedIn />} />
             <Route path="/blog/christmas-new-year-photoshoot-ideas-rajajinagar" element={<BlogPostChristmasNewYearPhotoshoot />} />
           </Routes>
         </Suspense>

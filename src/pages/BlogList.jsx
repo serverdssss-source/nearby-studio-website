@@ -7,6 +7,27 @@ import './Blog.css';
 
 const postsData = [
   {
+    path: "/blog/talking-head-youtube-linkedin-video-studio-bangalore",
+    title: "Talking-Head YouTube & LinkedIn Video Studio in Bangalore: Look Sharp Without a Full Crew",
+    excerpt: "Whether you're a startup founder building authority on LinkedIn or a creator growing on YouTube, here's how to record 3–5 crisp talking-head videos in a 2-hour studio slot in Rajajinagar...",
+    date: "December 29, 2026",
+    author: "Nearby Studio"
+  },
+  {
+    path: "/blog/skincare-cosmetics-food-product-shoot-bangalore",
+    title: "Skincare, Cosmetics & Food Product Shoots in Bangalore: Styling, Lighting & Props",
+    excerpt: "Glass bottles, metallic caps and fresh food each react differently to light. Here's how controlled studio lighting, 50+ props and tethering create scroll-stopping D2C visuals...",
+    date: "December 25, 2026",
+    author: "Nearby Studio"
+  },
+  {
+    path: "/blog/clothing-brand-lookbook-catalogue-shoot-bangalore",
+    title: "Lookbook & Catalogue Shoots for Clothing Brands in Bangalore: Half-Day vs Full-Day Planning",
+    excerpt: "Planning an apparel shoot? Learn how many outfits fit in a 4-hour half-day vs 8-hour full-day booking, how to pace changes and how to capture stills and Reels in one session...",
+    date: "December 23, 2026",
+    author: "Nearby Studio"
+  },
+  {
     path: "/blog/christmas-new-year-photoshoot-ideas-rajajinagar",
     title: "Christmas & New Year Photoshoot Ideas in Rajajinagar, Bangalore: Family, Couple and Brand Shoots",
     excerpt: "The last week of December is when everyone wants a good photo. Here are festive studio shoot ideas for families, couples and brands at Nearby Studio, Rajajinagar: themes, outfits, props and reels...",
@@ -28,6 +49,13 @@ const postsData = [
     author: "Nearby Studio"
   },
   {
+    path: "/blog/green-screen-commercial-ads-explainer-videos-bangalore",
+    title: "How to Shoot Commercial Ads & Explainer Videos on a Green Screen in Bangalore",
+    excerpt: "Green screen is one of the fastest ways to shoot SaaS explainers, performance ads and founder promos. Here's how to light, frame and batch 5–10 ad variations in one studio slot...",
+    date: "December 12, 2026",
+    author: "Nearby Studio"
+  },
+  {
     path: "/blog/video-podcast-vs-audio-podcast",
     title: "Video Podcast vs Audio Podcast: Which Should You Choose?",
     excerpt: "Audio is simpler and cheaper, video gets you found on YouTube and gives you clips. Here's how equipment, editing time, costs and discovery compare, and why many creators record both...",
@@ -39,6 +67,13 @@ const postsData = [
     title: "How to Start a Podcast in Bangalore: Equipment, Setup and Your First Episode",
     excerpt: "Got a podcast idea but no episode online yet? Here's how to choose a format, what equipment you actually need, home vs studio costs and how to record and publish your first episode...",
     date: "December 7, 2026",
+    author: "Nearby Studio"
+  },
+  {
+    path: "/blog/4-person-round-table-podcast-panel-studio-bangalore",
+    title: "4-Person Round-Table Podcast & Panel Shoots in Bangalore: Setup, Cameras & Pricing",
+    excerpt: "Most podcast rooms only fit two people cleanly. Here's how our 4-person round-table setup, 3-camera framing and individual mics make panel discussions look and sound broadcast-ready...",
+    date: "December 2, 2026",
     author: "Nearby Studio"
   },
   {
